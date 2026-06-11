@@ -1,0 +1,7 @@
+Java is powerful.
+
+Java is object oriented.
+
+Java is used for web development.
+
+Learning Java is fun.
