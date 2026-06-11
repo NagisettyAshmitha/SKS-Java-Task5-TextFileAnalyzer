@@ -56,7 +56,7 @@ The application reads text data and provides useful statistics such as line coun
 
 ## 👩‍💻 Author
 
-Ashmi Nagisetty
+Ashmitha Nagisetty
 
 Java Development Internship Project
 
